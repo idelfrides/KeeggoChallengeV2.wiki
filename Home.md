@@ -1,10 +1,10 @@
 Welcome to the KeeggoChallengeV2 wiki!
 
-**# BrasilPrev**
+## BrasilPrev
 
 ● Realizar o desafio em Python. ● Criar um repositório no Github.
 
-**# O Desafio**
+### O Desafio
 
 Considere o seguinte jogo hipotético muito semelhante a Banco Imobiliário, onde várias de suas mecânicas foram simplificadas. Numa partida desse jogo, os jogadores se alteram em rodadas, numa ordem definida aleatoriamente no começo da partida. Os jogadores sempre começam uma partida com saldo de 300 para cada um.
 
@@ -40,7 +40,7 @@ O  **jogador aleatório** compra a propriedade que ele parar em cima com probabi
 
 Caso o jogo demore muito, como é de costume em jogos dessa natureza, o jogo termina na milésima rodada com a vitória do jogador com mais saldo. O critério de desempate é a ordem de turno dos jogadores nesta partida.
 
-**# Saída**
+###  Saída
 
 Uma execução do programa proposto deve rodar 300 simulações, imprimindo no console os dados referentes
 às execuções. Esperamos encontrar nos dados as seguintes informações:
