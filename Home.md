@@ -46,13 +46,13 @@ Caso o jogo demore muito, como é de costume em jogos dessa natureza, o jogo ter
 Uma execução do programa proposto deve rodar 300 simulações, imprimindo no console os dados referentes
 às execuções. Esperamos encontrar nos dados as seguintes informações:
 
-Quantas partidas terminam por time out (1000 rodadas);
+* Quantas partidas terminam por time out (1000 rodadas);
 
-Quantos turnos em média demora uma partida;
+* Quantos turnos em média demora uma partida;
 
-Qual a porcentagem de vitórias por comportamento dos jogadores;
+* Qual a porcentagem de vitórias por comportamento dos jogadores;
 
-Qual o comportamento que mais vence.
+* Qual o comportamento que mais vence.
 
 ## **Repositório do desafio técnico**
 
