@@ -1,4 +1,4 @@
-Welcome to the KeeggoChallengeV2 wiki!
+# Welcome to the KeeggoChallengeV2 wiki!
 
 ## BrasilPrev
 
@@ -40,7 +40,7 @@ O  **jogador aleatório** compra a propriedade que ele parar em cima com probabi
 
 Caso o jogo demore muito, como é de costume em jogos dessa natureza, o jogo termina na milésima rodada com a vitória do jogador com mais saldo. O critério de desempate é a ordem de turno dos jogadores nesta partida.
 
-###  Saída
+###  Saída Esperada
 
 Uma execução do programa proposto deve rodar 300 simulações, imprimindo no console os dados referentes
 às execuções. Esperamos encontrar nos dados as seguintes informações:
@@ -52,3 +52,8 @@ Quantos turnos em média demora uma partida;
 Qual a porcentagem de vitórias por comportamento dos jogadores;
 
 Qual o comportamento que mais vence.
+
+## Repositório do desafio técnico
+
+[ACESSE O REPO AQUI](https://github.com/idelfrides/KeeggoChallengeV2)
+
